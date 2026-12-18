@@ -15,7 +15,7 @@ cask "tilesflow" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "TilesFlow.app"
   binary "#{appdir}/TilesFlow.app/Contents/MacOS/tilectl"
