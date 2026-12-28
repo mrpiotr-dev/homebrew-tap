@@ -1,6 +1,6 @@
 cask "tilesflow" do
-  version "0.3.1,20261227002817"
-  sha256 "6f457e08df395a634f9db4ffadd6d80fc26d062d1021976425e397d2cc4d1458"
+  version "0.3.2,20261228122221"
+  sha256 "b8fe4e1c335eea11af5d18e3154ce323698b32cec67dc09805a312499d82567a"
 
   url "https://www.tilesflow.com/updates/TilesFlow-#{version.csv.first}-#{version.csv.second}.dmg"
   name "TilesFlow"
